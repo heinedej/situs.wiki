@@ -1,4 +1,4 @@
-### Let’s use git to retrieve the files we would need to build the Docker image. This would include the Dockerfile and a modified Makefile used during the build process.
+### Let’s use git to retrieve the files we would need to build the Docker image. This would include the Dockerfile and a modified Makefile used during the build process. Also included in this repository are the two data files we would be using to test.
 
 git clone https://github.com/heinedej/situs.git
 
@@ -6,10 +6,16 @@ git clone https://github.com/heinedej/situs.git
 
 cd situs
 
+### Build the Docker image
 docker build -t docker-situs .
+
+### List available images
 docker images
+
+### Show information for all the layers in the image
 docker history docker-situs
 
+### Run the container and generate ouput
 docker run -ti -v /home/heine/docker-situs/data:/situs docker-situs colores emd_2984_low_res_small.ccp4 pdb5a1a_shifted.pdb
 
 ### Follow the instructions from https://gitlab.com/heinedej/docker-situs/container_registry

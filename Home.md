@@ -18,4 +18,4 @@ docker history docker-situs
 ### Run the container and generate ouput
 docker run -ti -v /home/heine/docker-situs/data:/situs docker-situs colores emd_2984_low_res_small.ccp4 pdb5a1a_shifted.pdb
 
-### Follow the instructions from https://gitlab.com/heinedej/docker-situs/container_registry
+### Follow the instructions from https://gitlab.com/heinedej/docker-situs/container_registry to push image to Gitlab registry

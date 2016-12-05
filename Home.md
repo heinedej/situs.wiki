@@ -19,3 +19,13 @@ docker history docker-situs
 docker run -ti -v /home/heine/docker-situs/data:/situs docker-situs colores emd_2984_low_res_small.ccp4 pdb5a1a_shifted.pdb
 
 ### Follow the instructions from https://gitlab.com/heinedej/docker-situs/container_registry to push image to Gitlab registry
+
+### Deposit the code to Zenodo
+
+Follow instructions at https://guides.github.com/activities/citable-code/
+
+### Export Docker image and upload to Zenodo
+
+https://zenodo.org/deposit/new
+
+ 

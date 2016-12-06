@@ -15,7 +15,7 @@ docker images
 docker history docker-situs:_student-id_
 
 ### Run the container and generate ouput
-docker run -ti -v /home/:_student-id_/situs/data:/situs docker-situs:_student-id_ colores emd_2984_low_res_small.ccp4 pdb5a1a_shifted.pdb
+docker run -ti -v /home/_student-id_/situs/data:/situs docker-situs:_student-id_ colores emd_2984_low_res_small.ccp4 pdb5a1a_shifted.pdb
 
 ### Push Docker image to Gitlab registry (Only instructor)
 Follow the instructions from https://gitlab.com/heinedej/docker-situs/container_registry

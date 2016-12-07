@@ -25,12 +25,9 @@ Follow instructions at https://guides.github.com/activities/citable-code/
 
 ### Export Docker image and upload to Zenodo
 docker save registry.gitlab.com/heinedej/docker-situs > docker-situs.tar
-gzip docker-situs.tar
-https://zenodo.org/deposit/new
 
-
-docker save registry.gitlab.com/heinedej/docker-situs > docker-situs.tar
 gzip docker-situs.tar
+
 https://zenodo.org/deposit/new
 
  
